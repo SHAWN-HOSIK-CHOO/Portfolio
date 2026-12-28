@@ -207,7 +207,7 @@ $$
 $$
 
 $$
-\text{ThreatBudget} = \max(1, \operatorname{round}(\text{BaseBudget} \times \text{FloorScale}))
+\text{ThreatBudget} = \max(1, \text{round}(\text{BaseBudget} \times \text{FloorScale}))
 $$
 
 ### 6.4 방 좌표 구역 (스폰 기준점)
