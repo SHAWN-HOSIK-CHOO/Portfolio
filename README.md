@@ -30,6 +30,7 @@
 
 **[기획서: 세계관 및 서사 구조](./Docs/P1_Concept.md)**  
 **[기획서: 전투 및 스킬 시스템](./Docs/P1_Battle.md)**  
+**[스킬 기획 예시](https://docs.google.com/spreadsheets/d/1pe097DdprxizXekANOKJdcRlFq8O988LMSCuxy7HOE4/edit?gid=1308325706#gid=1308325706)**
 **[기획서: 합성 시스템](./Docs/P1_Fusion.md)**  
 **[기획서: 스테이지 시스템](./Docs/P1_Stage.md)**  
 
