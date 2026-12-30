@@ -191,7 +191,7 @@ ex. 타격할 때마다 체력을 회복해주는 약공격 1타에는 SurpriseS
 
 ## 10. 방 단위 AI 집단 전투 제어 (`CombatDirector` & BT)
 
-일반 방 스포너(`AP1RoomEncounterSpawner`)와 최종 방 일반 유입 적(`AP1FinalObjectiveBase`)은 **`UP1RoomCombatDirectorComponent`**를 통해 다수의 적이 동시에 덮치지 않도록 공격 토큰과 동심원 포지셔닝을 중앙 제어한다. (보스 몬스터 및 석상 등 고정 기믹형 적은 제어 대상에서 제외되어 자율 행동한다.)
+일반 방 스포너(`AP1RoomEncounterSpawner`)와 최종 방 일반 유입 적(`AP1FinalObjectiveBase`)은 `UP1RoomCombatDirectorComponent`를 통해 다수의 적이 동시에 덮치지 않도록 공격 토큰과 동심원 포지셔닝을 중앙 제어한다. (보스 몬스터 및 석상 등 고정 기믹형 적은 제어 대상에서 제외되어 자율 행동한다.)
 
 ### 10.1 5개 공격 토큰 풀 및 글로벌 간격
 
