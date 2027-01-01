@@ -10,7 +10,7 @@
 <br>
 
 ### MageNet (개발 중)  
-<img width="400" height="210" alt="Image" src="https://github.com/user-attachments/assets/4bc2141d-2d70-4e4f-9630-457320f4aad6" />
+<img width="400" height="210" alt="Statue" src="https://github.com/user-attachments/assets/67c5ecaf-6104-400d-88cf-3d53e4050a8b" />
 <img width="400" height="210" alt="Image" src="https://github.com/user-attachments/assets/6bbb7c8a-3940-4369-858a-a09622bf9465" />
 <img width="400" height="210" alt="PlaySample" src="https://github.com/user-attachments/assets/98a9f908-dae4-41b9-bd81-ad90c2d1e2a2" />
 <img width="400" height="210" alt="Image" src="https://github.com/user-attachments/assets/7fb85bd5-bac7-484c-944d-9ac98a3d34d9" />  
